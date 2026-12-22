@@ -1,0 +1,5 @@
+# NOOA needs Python >=3.12,<3.14 (per its pyproject.toml)
+nooa==0.0.13
+pydantic>=2.14
+# Optional, only for the `nooa connect` alias flow:
+# nooa[cli]==0.0.13
